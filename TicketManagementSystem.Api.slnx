@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ticketmanagementsystem.api.client/ticketmanagementsystem.api.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TicketManagementSystem.Api.Server/TicketManagementSystem.Api.Server.csproj" />
+</Solution>

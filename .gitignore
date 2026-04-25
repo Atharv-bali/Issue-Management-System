@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.dll
+
+# VS Code / Visual Studio
+.vs/
+.vscode/
+
+# Node
+node_modules/
+
+# Logs
+*.log
